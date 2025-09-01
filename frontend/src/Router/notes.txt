@@ -1,0 +1,32 @@
+Import CSS Module Classes
+The statement import classes from './signup.module.css' imports the CSS module file named signup.module.css into a JavaScript 
+or TypeScript file. This import creates a JavaScript object, named classes in this case, where each property corresponds to a 
+class name defined in the CSS file.
+
+The class names in the CSS file are automatically scoped to prevent global naming conflicts, meaning each class is assigned a unique, 
+globally unique name by the build tool.
+
+This allows developers to use descriptive, simple class names in their CSS (like button or input) without worrying about collisions 
+with other components.
+
+The classes object can then be used in JSX to apply styles, for example, by using className={classes.button} to apply the button 
+class to an element.
+
+This approach is a standard way of importing CSS Modules and is supported by major frameworks and build tools.
+
+
+during project creation, vite used to create new project, as it's fast 
+npm create vite@latest
+
+✔ Project name: … my-react19-app
+✔ Select a framework: › React
+✔ Select a variant: › JavaScript
+
+cd my-react19-app
+npm install
+
+npm run dev
+
+
+
+https://www.dhiwise.com/post/useselector-how-to-access-redux-store-state-in-react

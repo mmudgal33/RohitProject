@@ -1,0 +1,328 @@
+/* .verticalFlex > .buttonsGroup3 { */
+/* .buttonsGroup3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+} */
+
+.container {
+    /* height: 650px; */
+    /* height: auto; */
+    height: 100vh;
+    width: 100vw;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(255, 170, 0);
+    position: absolute;
+    /* top: 0;
+    left: 0; */
+    /* z-index: 999999; */
+    border: 1px solid #444;
+    border-radius: 10px;
+
+
+}
+
+
+/* buttonsGroup1 */
+.container>.buttonsGroup1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container>.buttonsGroup1>.privateBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.container>.buttonsGroup1>.privateBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+.container>.buttonsGroup1>.personalBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.container>.buttonsGroup1>.personalBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.container>.buttonsGroup1>.globalBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.container>.buttonsGroup1>.globalBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.container>.buttonsGroup1>.publicBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.container>.buttonsGroup1>.publicBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+
+
+
+/* buttonsGroup2 */
+.container>.buttonsGroup2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container>.buttonsGroup2>.fireBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.container>.buttonsGroup2>.fireBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+.container>.buttonsGroup2>.waterBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.container>.buttonsGroup2>.waterBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.container>.buttonsGroup2>.airBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.container>.buttonsGroup2>.airBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.container>.buttonsGroup2>.earthBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.container>.buttonsGroup2>.earthBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+
+
+
+/* buttonsGroup3 */
+/* .buttonsGroup3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+} */
+
+#homeNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+#homeNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+#privateNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+#privateNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+#loginNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+#loginNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+#signupNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+#signupNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
