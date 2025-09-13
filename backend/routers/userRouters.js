@@ -2,13 +2,14 @@
 const express = require('express');
 
 const router = new express.Router();
+const {verifyToken} = require('../middlewares/verifyToken')
 
 require('../database/conn');
 const User = require('../models/userSchema');
 
-router.get('/', (req, res) => {
-    res.send('Express Router In RestAPI complete app');
-});
+// router.get('/', (req, res) => {
+//     res.send('Express Router In RestAPI complete app');
+// });
 
 
 
@@ -24,7 +25,7 @@ router.get('/', (req, res) => {
 // })
 
 // register new user document
-router.post("/users", async (req, res) => {
+router.post("/users", verifyToken, async (req, res) => {
     console.log(req.body);
 
     try {
@@ -41,7 +42,7 @@ router.post("/users", async (req, res) => {
 })
 
 // read data of registered users
-router.get('/users', async (req, res) => {
+router.get('/users', verifyToken, async (req, res) => {
     try {
         const userDataRead = await User.find();
         res.send(userDataRead);
@@ -49,7 +50,7 @@ router.get('/users', async (req, res) => {
 })
 
 // get individual user data using email and password
-router.post('/login', async (req, res) => {
+router.post('/login', verifyToken, async (req, res) => {
     console.log('req.params: ', req.body)
     try {
 
@@ -67,7 +68,7 @@ router.post('/login', async (req, res) => {
 
 
 // get individual user data using id
-router.get('/users/:id', async (req, res) => {
+router.get('/users/:id', verifyToken, async (req, res) => {
     console.log('req.params: ', req.params)
     try {
         const _id = req.params.id;
@@ -81,7 +82,7 @@ router.get('/users/:id', async (req, res) => {
 
 // update user by it's id
 // body -> raw -> json
-router.patch('/users/:id', async (req, res) => {
+router.patch('/users/:id', verifyToken, async (req, res) => {
     console.log('req.body: ', req.body)
     try {
         const _id = req.params.id;
@@ -101,7 +102,7 @@ router.patch('/users/:id', async (req, res) => {
 
 // update user by it's id
 // body -> raw -> json
-router.put('/users/:id', async (req, res) => {
+router.put('/users/:id', verifyToken, async (req, res) => {
     console.log('req.body: ', req.body)
     try {
         const _id = req.params.id;
@@ -121,7 +122,7 @@ router.put('/users/:id', async (req, res) => {
 
 
 // handling delete request
-router.delete('/users/:id', async (req, res) => {
+router.delete('/users/:id', verifyToken, async (req, res) => {
     try {
         const deleteUserData = await User.findByIdAndDelete(req.params.id);
         if (!req.params.id) { return res.status(400).send(); }

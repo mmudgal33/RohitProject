@@ -1,0 +1,346 @@
+/* background-color: rgb(255, 170, 0);
+    position: absolute;
+    border: 1px solid #444;
+    border-radius: 10px; */
+
+.container{
+    
+    box-sizing: border-box;
+    height: 60px;
+    width: 100%;
+    border-bottom: 1px solid #d3c5c5;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #fff;
+    z-index: 99999; 
+}
+
+nav{
+    background-color: lightgray;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    /* position: sticky; */
+    top: 0;
+    overflow: hidden;
+
+    height: 60px;
+    width: 100vw;
+    top: 0;
+    left: 0;
+  
+    
+    
+}
+
+
+
+nav a{
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 20px;
+    border-bottom: 5px solid fff;
+}
+
+nav a:active{
+    font-weight: bold;
+    font-size: 23px;
+    
+
+}
+
+nav a:hover{
+    border-color: #f22a9b;
+    color: #f22aac;
+    /* background-color: #fff; */
+
+}
+
+
+
+
+
+
+.privateBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.privateBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+.personalBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.personalBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.globalBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.globalBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.publicBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.publicBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+
+
+.homeNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.homeNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+/* .privateNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.privateNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+} */
+
+.loginNav {
+    margin-top: 2rem;
+    outline: none;
+    border: .1px solid transparent;
+    padding: .25rem .25rem;
+    background-color: #f22aa5;
+    color: #ffffff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.loginNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.loginNav :visited {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+.signupNav {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.signupNav :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+
+
+
+
+
+
+
+.fireBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.fireBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+
+.waterBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.waterBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.airBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.airBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+.earthBtn {
+    margin-top: 2rem;
+    outline: none;
+    border: 1px solid transparent;
+    padding: .5rem .5rem;
+    background-color: #f22aa5;
+    color: #fff;
+    font-weight: 250;
+    font-size: 15px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+
+.earthBtn :hover {
+    border-color: #f22a9b;
+    color: #f22aac;
+    background-color: #fff;
+}
+
+

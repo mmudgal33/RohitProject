@@ -1,0 +1,12 @@
+.publicpage{
+    /* height: calc(100vh - 60px); */
+
+    /* border-radius: 20px; */
+    /* height: 1000px; */
+    height: 100vh;
+    width: 100vw;
+    background-color: #f00;
+    
+    /* background-color: #fff; */
+}
+

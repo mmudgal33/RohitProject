@@ -80,6 +80,10 @@ const userSchema = new mongoose.Schema({
         required:true,
         trim:true,
         // enum: []
+    },
+    isAdmin: {
+        type: Boolean,
+        default: false,
     }
 
 })

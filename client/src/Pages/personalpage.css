@@ -1,0 +1,8 @@
+.personalpage{
+    border-radius: 20px;
+    /* height: 1000px; */
+    /* height: auto; */
+    height: 100vh;
+    width: 80vw;
+    background-color: #fff;
+}

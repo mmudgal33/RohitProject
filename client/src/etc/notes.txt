@@ -1,0 +1,205 @@
+[
+  {
+    _id: ObjectId("68aa31ad8a9b0ac4316fff14"),
+    First_Name: 'mohit',
+    Last_Name: 'mudgal',
+    Gender: 'female',
+    Email: 'mmudgal41@gmail.com',
+    age: 27,
+    password: 'Triveni_kaul45',
+    cpassword: 'Triveni_kaul45',
+    dob: ISODate("2009-03-17T00:00:00.000Z"),
+    state: 'Uttar Pradesh',
+    district: 'Paschim Medinipur',
+    tehsil: 'Fatehpur',
+    __v: 0
+  },
+  {
+    _id: ObjectId("68ab6e757b8d26a78aadaf96"),
+    First_Name: 'mohit',
+    Last_Name: 'mudgal',
+    Gender: 'male',
+    Email: 'mmudgal53@gmail.com',
+    age: 29,
+    password: 'Triveni_kaul33',
+    cpassword: 'Triveni_kaul33',
+    dob: ISODate("1991-12-09T00:00:00.000Z"),
+    state: 'Uttar Pradesh',
+    district: 'Paschim Medinipur',
+    tehsil: 'Fatehpur',
+    __v: 0
+  },
+  {
+    _id: ObjectId("68ab72a77b8d26a78aadaf98"),
+    First_Name: 'radha',
+    Last_Name: 'rani',
+    Gender: 'female',
+    Email: 'rradha26@gmail.com',
+    age: 28,
+    password: 'Triveni_kaul33',
+    cpassword: 'Triveni_kaul33',
+    dob: ISODate("1993-07-26T00:00:00.000Z"),
+    state: 'Maharashtra',
+    district: 'Nashik',
+    tehsil: 'Nashik',
+    __v: 0
+  }
+]
+
+
+
+
+
+ {
+    _id: ObjectId("6554e1d766d6133170af49ff"),
+    username: 'mmudgal33',
+    email: 'Mmudgal33@gmail.com',
+    password: '$2b$10$3UEWrlUZBFdmYxzehaxkoe7zKcA7uuCdCPl633eQQSRYH9VSuwdaC',
+    isAdmin: false,
+    __v: 0
+  },
+  {
+    _id: ObjectId("65563a6c23725d12d6e99029"),
+    username: 'mmudgal34',
+    email: 'Mmudgal34@gmail.com',
+    password: '$2b$10$vVSpCOLeh8MxIqvNd4ncEuNKR1G8iz2N5a99MWAu.l2vwIIBx64S2',
+    isAdmin: false,
+    __v: 0
+  },
+  {
+    _id: ObjectId("65565b9223725d12d6e9902e"),
+    username: 'admin',
+    email: 'mmudgal33@gmail.com',
+    password: '$2b$10$jakGCjnp3vrHzDiWUQgkD.xX5w6WgNzK9mrlCEcHOxGTSqL8EKZOy',
+    isAdmin: true,
+    __v: 0
+  }
+]
+
+
+
+mmudgal33@gmail.com
+Trivenikaul@33
+
+
+
+
+
+
+
+
+
+
+
+
+rj praveen
+https://y2meta.tube/convert/
+Tech Skills That Companies Are Desperate For Warikoo Careers Hindi
+
+https://www.youtube.com/shorts/gM96pdTOCP0?feature=share
+
+First_Name: '',
+        Last_Name: '',
+        Gender: '',
+        Email: '',
+        age: '',
+        password: 'Triveni_kaul33',
+        cpassword: 'Triveni_kaul33',
+        dob: '',
+        state: '',
+        district: '',
+        tehsil: ''
+
+
+
+{
+    "_id": "68aa31bb8a9b0ac4316fff16",
+    "First_Name": "mohit",
+    "Last_Name": "mudgal",
+    "Gender": "male",
+    "Email": "mmudgal33@gmail.com",
+    "age": 27,
+    "password": "Triveni_kaul33",
+    "cpassword": "Triveni_kaul33",
+    "dob": "2009-03-17T00:00:00.000Z",
+    "state": "Uttar Pradesh",
+    "district": "Paschim Medinipur",
+    "tehsil": "Fatehpur",
+    "__v": 0
+}
+
+KAJRA MOHABBAT WALA movie
+
+const cors = require('cors');
+// CORS No Access-Control-Allow-Origin
+app.use(cors());
+
+
+
+
+
+
+
+
+
+
+
+
+//rafc
+import React from 'react'
+import {Routes, Route, useNavigate} from 'react-router-dom'
+
+// import { RohitFormNavbar } from './RohitForm/RohitFormNavbar';
+import {RohitFormikForm} from './FormValidation/RohitFormikForm'
+
+export const AppRouter = () => {
+    const nanigate = useNavigate();
+  return (
+    <>
+      <Navbar/>
+      <Routes>
+      <Route path='/' element={<RohitFormikForm />} />
+      </Routes>
+    </>
+
+  )
+}
+
+export defa
+import {Routes, Route, useNavigate} from 'react-router-dom'ult AppRouter
+
+
+
+
+
+
+
+
+
+
+
+const today = new Date();
+    const birthDateObj = new Date(birthDate);
+    let age = today.getFullYear() - birthDateObj.getFullYear();
+    const monthDiff = today.getMonth() - birthDateObj.getMonth();
+
+    // Adjust age if the birthday hasn't occurred yet this year
+    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDateObj.getDate())) {
+        age--;
+    }
+
+rradha26@gmail.com
+mmudgal53@gmail.com
+Triveni_kaul33
+
+, password: req.body.password
+
+Nitibha kaul
+cinderella closet
+
+
+
+// "start": "react-scripts start",
+    // "build": "react-scripts build",
+    // "test": "react-scripts test",
+    // "eject": "react-scripts eject"
